@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pip Wardrobe · PiJong</title><link rel="stylesheet" href="style.css"></head>
+<body><header><nav><img src="./pipjong.png" alt=""><b>PiJong</b><span> / &nbsp; Studio</span><button id="import">Open schedule</button><input type="file" accept=".json" hidden id="load"><button class="primary" id="publish" disabled>Export draft</button></nav></header>
+<main>
+<div class="intro"><div><small>CHARACTER STUDIO</small><h1>Pip Wardrobe</h1></div><p id="status" role="status">Loading schedule…</p></div>
+<div class="columns">
+<section class="stage"><div class="head"><small>OUTFIT PREVIEW</small><span id="badge">Built in</span></div><div class="frame"><div id="preview" class="sprite"></div></div>
+<h2 id="title">Supervillain</h2>
+<div class="poses" id="poses"><button>Wave</button><button>Tile</button><button>Scan</button><button>Win</button></div></section>
+<section class="editor"><h2 id="editorTitle">Schedule an outfit</h2>
+<form id="edit">
+<div class="choices" id="choices"><button type="button" data-art="villain"><img src="./villain.webp" alt="">Supervillain</button><button type="button" data-art="jungle"><img src="./jungle.webp" alt="">Jungle adventure</button><button type="button" data-art="classic"><img src="./pip-win.png" alt="">Classic Pip</button><button type="button" data-art="upload"><strong>＋</strong>Upload PNG</button></div>
+<div id="custom" hidden><div class="pair"><label>Outfit name<input id="name" maxlength="48" placeholder="Lantern festival"></label><label>Artwork format<select id="grid"><option value="2">Four poses · 2 × 2</option><option value="1">One pose</option></select></label></div>
+<input id="artfile" aria-label="Upload costume" type="file" accept="image/png"><p>Square PNG, up to 2 MB and 1536 px. For four poses, place wave and tile on top, scan and win below.</p></div>
+<div class="pair"><label>Starts<input required type="datetime-local" id="start"></label><label>Ends<input required type="datetime-local" id="end"></label></div>
+<p id="zone"></p><div class="controls"><button type="button" id="reset">Reset</button><button id="save" class="primary">Add to schedule</button></div>
+</form></section></div>
+<section class="timeline"><div class="head"><h2>Event schedule</h2><small id="count"></small></div><p>Pip wears the scheduled outfit automatically. Changes here stay in your browser until signed and published. Between events, Pip alternates outfits daily.</p><div id="rows"></div></section>
+<footer id="help"></footer>
+</main>
+
+<script src="pin.js"></script><script src="schedule.js"></script><script src="admin.js"></script></body></html>
