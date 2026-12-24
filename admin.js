@@ -56,7 +56,7 @@ function render(){
  }
 }
 for(const b of $('choices').children)b.onclick=()=>{art=b.dataset.art;preview();};
-$('name').oninput=preview;$('grid').onchange=preview;$('reset').onclick=reset;
+$('name').oninput=preview;$('grid').onchange=preview;$('resetDraft').onclick=reset;
 $('artfile').onchange=async()=>{
  const file=$('artfile').files[0];image='';preview();if(!file)return;
  try{

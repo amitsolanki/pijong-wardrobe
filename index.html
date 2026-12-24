@@ -12,10 +12,10 @@
 <div id="custom" hidden><div class="pair"><label>Outfit name<input id="name" maxlength="48" placeholder="Lantern festival"></label><label>Artwork format<select id="grid"><option value="2">Four poses · 2 × 2</option><option value="1">One pose</option></select></label></div>
 <input id="artfile" aria-label="Upload costume" type="file" accept="image/png"><p>Square PNG, up to 2 MB and 1536 px. For four poses, place wave and tile on top, scan and win below.</p></div>
 <div class="pair"><label>Starts<input required type="datetime-local" id="start"></label><label>Ends<input required type="datetime-local" id="end"></label></div>
-<p id="zone"></p><div class="controls"><button type="button" id="reset">Reset</button><button id="save" class="primary">Add to schedule</button></div>
+<p id="zone"></p><div class="controls"><button type="button" id="resetDraft">Reset</button><button id="save" class="primary">Add to schedule</button></div>
 </form></section></div>
 <section class="timeline"><div class="head"><h2>Event schedule</h2><small id="count"></small></div><p>Pip wears the scheduled outfit automatically. Changes here stay in your browser until signed and published. Between events, Pip alternates outfits daily.</p><div id="rows"></div></section>
 <footer id="help"></footer>
 </main>
 
-<script src="pin.js"></script><script src="schedule.js"></script><script src="admin.js"></script></body></html>
+<script src="pin.js"></script><script src="schedule.js"></script><script src="admin.js?v=2"></script></body></html>
